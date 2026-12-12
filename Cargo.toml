@@ -1,6 +1,7 @@
 [package]
 name = "notula"
 version = "2.0.0"
+license = "MIT"
 edition = "2021"
 description = "Lokale vergaderassistent: opnemen, transcriberen en notuleren"
 

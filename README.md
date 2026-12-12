@@ -60,3 +60,7 @@ target\release\Notula.exe --transcribe opname.wav
 | `src/ui/` | interface (egui) |
 
 De vorige versie (C# in `app/`, Python in `meeting_assistant/`, `start-csharp.bat`) staat er nog, maar wordt niet meer gebruikt.
+
+## Licentie
+
+[MIT](LICENSE). De motoren en modellen die Notula downloadt, hebben hun eigen licenties.
