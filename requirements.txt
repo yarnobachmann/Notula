@@ -1,0 +1,3 @@
+# This project uses the local Python installations already available on the PC.
+# Required at runtime for speech recognition: faster-whisper or openai-whisper.
+# No package installation is performed by start.bat.

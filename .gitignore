@@ -1,0 +1,10 @@
+__pycache__/
+recordings/
+*.py[cod]
+.venv/
+.pip-tmp/
+Notula.exe
+bin/
+target/
+dist/
+obsidian brain/
